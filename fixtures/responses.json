@@ -1,0 +1,14 @@
+{
+  "valid_text": {
+    "status": "success",
+    "text": "This is a fixture response."
+  },
+  "empty_text": {
+    "status": "success",
+    "text": ""
+  },
+  "exception": {
+    "status": "error",
+    "message": "Simulated provider exception."
+  }
+}

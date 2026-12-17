@@ -1,0 +1,8 @@
+MULTI-MODEL AI CHAT BACKEND
+Providers: mock | openai | gemini
+Select provider: mock
+Chat started. Type 'exit' to quit.
+You: Hello
+Assistant [mock]: Mock response: Hello
+You: exit
+Goodbye!

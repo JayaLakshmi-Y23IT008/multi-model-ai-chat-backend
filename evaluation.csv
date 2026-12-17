@@ -1,0 +1,13 @@
+test_case,actual_result,execution_observation
+Provider selector accepts mock,PASS,Executed successfully
+Unknown provider rejected,PASS,Executed successfully
+OpenAI missing key rejected locally,PASS,Executed successfully
+Gemini missing key rejected locally,PASS,Executed successfully
+Valid fixture response normalized,PASS,Executed successfully
+Empty fixture response handled,PASS,Executed successfully
+Provider exception handled,PASS,Executed successfully
+Two conversation objects isolated,PASS,Executed successfully
+Three async chunks combined,PASS,Executed successfully
+Interrupted stream raises error,PASS,Executed successfully
+Empty stream boundary,PASS,Executed successfully
+Single chunk boundary,PASS,Executed successfully
